@@ -1,0 +1,16 @@
+# Dependencies
+node_modules
+
+# Generated output
+.next
+/out
+/build
+/coverage
+/playwright-report
+/test-results
+.vercel
+next-env.d.ts
+*.tsbuildinfo
+
+# Package manager lockfile
+pnpm-lock.yaml
