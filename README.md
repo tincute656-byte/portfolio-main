@@ -1,36 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Xuân Tín — Portfolio
 
-## Getting Started
+A bilingual personal portfolio built with Next.js App Router, next-intl, and Tailwind CSS v4. English is the default language; Vietnamese is available at /vi.
 
-First, run the development server:
+## Run locally
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
+Use Node.js 26 or newer and pnpm:
+
+~~~bash
+pnpm install
 pnpm dev
-# or
-bun dev
-```
+~~~
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000). The home route forwards to /en.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Update the portfolio
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Most portfolio content lives in [src/data/portfolio.ts](src/data/portfolio.ts):
 
-## Learn More
+- Profile name, role, location, email, and GitHub link
+- Home page introduction and about preview
+- Project titles, descriptions, roles, tags, artwork labels, and source links
+- About page story, working approach, and career milestones
 
-To learn more about Next.js, take a look at the following resources:
+Change the visible interface labels in src/messages/en.json and src/messages/vi.json. Both files use matching sections and keys.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The page structure and visual styling live in src/app/[locale]/ and src/components/. Edit a shared component there when a visual change should apply to both languages. Design values are collected in src/styles/tokens.css; page and component rules are in src/app/[locale]/globals.css.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Set NEXT_PUBLIC_SITE_URL to the deployed website origin to generate absolute canonical and language-alternate URLs. Until then, the pages still render with local routes.
 
-## Deploy on Vercel
+## Routes
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- /en and /vi — home
+- /en/projects and /vi/projects — project explorer
+- /en/about and /vi/about — story and roadmap
+- /en/contact and /vi/contact — contact links

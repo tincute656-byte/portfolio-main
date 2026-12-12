@@ -52,7 +52,7 @@ The page uses a two-column **Sticky List** layout:
     - **EN:** Selected the hybrid technology stack (C++20 / Qt 6 / QML / Qt WebEngine paired with React 19, Vite, Tailwind CSS 4, Zustand, TanStack Query and SQLite), designed the end-to-end UI/UX, established repository conventions and team workflows, and built reusable frontend UI components communicating with the native C++ backend via Qt WebChannel.
     - **VI:** Lựa chọn kiến trúc công nghệ lai (C++20 / Qt 6 / QML / Qt WebEngine kết hợp React 19, Vite, Tailwind CSS 4, Zustand, TanStack Query và SQLite), trực tiếp thiết kế UI/UX, thiết lập quy ước mã nguồn cùng workflow làm việc cho cả nhóm, và phát triển các thành phần giao diện (UI components) giao tiếp với backend C++ qua Qt WebChannel.
 - **Links:**
-    - **View Source Code:** `https://github.com/TTNguyen2505/WordSprint`
+    - **GitHub Profile:** `https://github.com/tincute656-byte`
     - **Visit Website:** `#wordsprint-website`
 
 ---
@@ -76,7 +76,7 @@ The page uses a two-column **Sticky List** layout:
     - **EN:** Initiated the project concept around making mathematical graphics documentation accessible, divided tasks across the 5-member team, implemented the geometric transformation modules (core/transform, math/matrix, math/interpolation, math/geometry in C++17), and refactored the codebase into a clean modular architecture separating public headers (include/) from implementations (src/) built via CMake, Ninja, and PowerShell.
     - **VI:** Lên ý tưởng đề tài gắn với việc phổ biến tài liệu toán học ứng dụng, phân chia công việc cho nhóm 5 thành viên, trực tiếp cài đặt phần biến hình (core/transform, math/matrix, math/interpolation, math/geometry bằng C++17), và refactor toàn bộ dự án sang kiến trúc module rõ ràng tách biệt file tiêu đề (include/) với mã nguồn (src/) biên dịch bằng CMake, Ninja và PowerShell.
 - **Links:**
-    - **View Source Code:** `https://github.com/TTNguyen2505/bmp24-processor`
+    - **GitHub Profile:** `https://github.com/tincute656-byte`
     - **Visit Website:** `#bmp24-website`
 
 ---
@@ -100,7 +100,7 @@ The page uses a two-column **Sticky List** layout:
     - **EN:** Architected and built the Next.js and TypeScript application with an English-first bilingual system (EN / VI), centralized all profile metadata, project entries, and localized copy into a single configuration file (data/portfolio.ts) for effortless GitHub forking, and integrated a digital business card (/contact) with downloadable .vcf vCard generation designed for NFC tag sharing.
     - **VI:** Thiết kế và xây dựng ứng dụng Next.js và TypeScript hỗ trợ song ngữ ưu tiên tiếng Anh (EN / VI), gom toàn bộ thông tin hồ sơ, danh sách dự án và nội dung song ngữ vào một file cấu hình duy nhất (data/portfolio.ts) để các thành viên fork nhanh trên GitHub, đồng thời tích hợp tính năng danh thiếp số (/contact) kèm tạo tệp danh bạ .vcf phục vụ chia sẻ qua thẻ NFC.
 - **Links:**
-    - **View Source Code:** `https://github.com/TTNguyen2505`
+    - **GitHub Profile:** `https://github.com/tincute656-byte`
     - **Visit Website:** `#personal-portfolio-website`
 
 ---

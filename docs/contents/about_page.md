@@ -12,7 +12,7 @@ This document defines the English-first bilingual copy (`EN` primary, `VI` secon
     - **EN:** What draws me to Software Engineering is the craft of turning complex, unstructured problems into clean, maintainable systems—whether that means parsing raw binary image data in C++ or designing responsive web and desktop interfaces.
     - **VI:** Điều khiến mình gắn bó với Kỹ thuật phần mềm là quá trình biến những bài toán phức tạp, rời rạc thành các hệ thống có cấu trúc rõ ràng và dễ bảo trì—từ việc xử lý dữ liệu nhị phân ở tầng thấp bằng C++ cho đến thiết kế giao diện web và desktop trực quan.
 
-- **Badges & Attribution:** `C++ / Web`, `[ Avatar ]`, `By Nathan Tran (Trần Trọng Nguyên)`
+- **Badges & Attribution:** `C++ / Web`, `[ Avatar ]`, `By Xuân Tín (Đoàn Xuân Tín)`
 
 - **Image Asset (Temporary Placeholder):** `/images/placeholders/about-portrait.svg` _(Tilted workspace portrait card — image only, no overlaid metadata text)_.
 

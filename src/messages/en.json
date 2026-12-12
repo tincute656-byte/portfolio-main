@@ -1,0 +1,82 @@
+{
+    "Metadata": {
+        "title": "Xuân Tín — Software Engineer",
+        "description": "Information Technology student building structured, thoughtful software in Ho Chi Minh City."
+    },
+    "Navigation": {
+        "home": "Home",
+        "projects": "Projects",
+        "about": "About",
+        "contact": "Contact",
+        "openMenu": "Open navigation",
+        "closeMenu": "Close navigation",
+        "mainNavigation": "Main navigation",
+        "mobileNavigation": "Mobile navigation",
+        "skipToContent": "Skip to content",
+        "language": "Language"
+    },
+    "Common": {
+        "viewProject": "Select project",
+        "sourceCode": "Visit GitHub profile",
+        "visitWebsite": "Visit website",
+        "viewAllProjects": "View all projects",
+        "moreAboutMe": "More about me",
+        "contactMe": "Contact me",
+        "sendEmail": "Send me an email",
+        "backToTop": "Back to top",
+        "soon": "Coming soon",
+        "selected": "Selected"
+    },
+    "HomePage": {
+        "metadataTitle": "Home",
+        "scrollCta": "Explore my work",
+        "universityLabel": "Studying at",
+        "quoteLabel": "A reminder I like",
+        "featuredEyebrow": "Selected work",
+        "featuredTitle": "Projects built with care.",
+        "featuredNote": "A couple of projects worth a closer look.",
+        "aboutEyebrow": "A little about me",
+        "aboutTitle": "I like making complex things feel clear.",
+        "aboutCta": "Get to know me",
+        "avatarLabel": "Xuân Tín avatar placeholder"
+    },
+    "ProjectsPage": {
+        "metadataTitle": "Projects",
+        "title": "Projects",
+        "subtitle": "A collection of academic and personal software projects—from low-level C++ systems to desktop and web applications.",
+        "selectedProject": "Project preview",
+        "myRole": "My role",
+        "technologies": "Built with",
+        "chooseProject": "Choose a project to see its details",
+        "projectCount": "{count, plural, one {# project} other {# projects}}"
+    },
+    "AboutPage": {
+        "metadataTitle": "About",
+        "eyebrow": "How I think and work",
+        "workflowEyebrow": "Collaboration · Engineering workflow",
+        "planEyebrow": "Looking ahead",
+        "planTitle": "My plan",
+        "planContextLabel": "What I'm working toward",
+        "contactPrompt": "Looking for an engineer who values clear architecture and thoughtful teamwork? Let's connect.",
+        "githubAttribution": "Xuân Tín · Đoàn Xuân Tín"
+    },
+    "ContactPage": {
+        "metadataTitle": "Contact",
+        "eyebrow": "Say hello",
+        "title": "Let's build something useful.",
+        "intro": "I’m open to internship and fresher opportunities, thoughtful collaborations, and conversations about software.",
+        "emailLabel": "Email",
+        "githubLabel": "GitHub",
+        "locationLabel": "Based in",
+        "availability": "Open to internship and fresher opportunities",
+        "responseNote": "The easiest way to reach me is by email."
+    },
+    "Footer": {
+        "closing": "Thanks for stopping by to see what I'm building.",
+        "identity": "Information Technology · UTC2",
+        "navigationTitle": "Explore",
+        "connectTitle": "Connect",
+        "linkedin": "LinkedIn · Coming soon",
+        "copyright": "All rights reserved."
+    }
+}

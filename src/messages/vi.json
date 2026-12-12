@@ -1,0 +1,82 @@
+{
+    "Metadata": {
+        "title": "Xuân Tín — Kỹ sư phần mềm",
+        "description": "Sinh viên Công nghệ thông tin xây dựng phần mềm có cấu trúc và trải nghiệm chỉn chu tại TP. Hồ Chí Minh."
+    },
+    "Navigation": {
+        "home": "Trang chủ",
+        "projects": "Dự án",
+        "about": "Giới thiệu",
+        "contact": "Liên hệ",
+        "openMenu": "Mở điều hướng",
+        "closeMenu": "Đóng điều hướng",
+        "mainNavigation": "Điều hướng chính",
+        "mobileNavigation": "Điều hướng trên điện thoại",
+        "skipToContent": "Bỏ qua điều hướng",
+        "language": "Ngôn ngữ"
+    },
+    "Common": {
+        "viewProject": "Chọn dự án",
+        "sourceCode": "Mở hồ sơ GitHub",
+        "visitWebsite": "Truy cập website",
+        "viewAllProjects": "Xem tất cả dự án",
+        "moreAboutMe": "Tìm hiểu về mình",
+        "contactMe": "Liên hệ với mình",
+        "sendEmail": "Gửi email cho mình",
+        "backToTop": "Lên đầu trang",
+        "soon": "Sắp ra mắt",
+        "selected": "Đang chọn"
+    },
+    "HomePage": {
+        "metadataTitle": "Trang chủ",
+        "scrollCta": "Khám phá dự án",
+        "universityLabel": "Đang học tại",
+        "quoteLabel": "Câu nhắc nhở yêu thích",
+        "featuredEyebrow": "Dự án tiêu biểu",
+        "featuredTitle": "Những dự án được làm bằng sự chỉn chu.",
+        "featuredNote": "Một vài dự án đáng để khám phá kỹ hơn.",
+        "aboutEyebrow": "Một chút về mình",
+        "aboutTitle": "Mình thích biến điều phức tạp thành dễ hiểu.",
+        "aboutCta": "Tìm hiểu thêm",
+        "avatarLabel": "Ảnh đại diện tạm thời của Xuân Tín"
+    },
+    "ProjectsPage": {
+        "metadataTitle": "Dự án",
+        "title": "Dự án",
+        "subtitle": "Các dự án phần mềm học thuật và cá nhân—từ hệ thống C++ tầng thấp đến ứng dụng desktop và web.",
+        "selectedProject": "Xem trước dự án",
+        "myRole": "Vai trò của mình",
+        "technologies": "Công nghệ",
+        "chooseProject": "Chọn dự án để xem chi tiết",
+        "projectCount": "{count, plural, one {# dự án} other {# dự án}}"
+    },
+    "AboutPage": {
+        "metadataTitle": "Giới thiệu",
+        "eyebrow": "Cách mình suy nghĩ và làm việc",
+        "workflowEyebrow": "Phối hợp · Quy trình kỹ thuật",
+        "planEyebrow": "Định hướng tương lai",
+        "planTitle": "Kế hoạch của mình",
+        "planContextLabel": "Điều mình đang hướng tới",
+        "contactPrompt": "Bạn đang tìm một kỹ sư coi trọng kiến trúc rõ ràng và tinh thần làm việc nhóm? Kết nối với mình nhé.",
+        "githubAttribution": "Xuân Tín · Đoàn Xuân Tín"
+    },
+    "ContactPage": {
+        "metadataTitle": "Liên hệ",
+        "eyebrow": "Gửi lời chào",
+        "title": "Cùng xây dựng điều hữu ích.",
+        "intro": "Mình sẵn sàng trao đổi về cơ hội thực tập, vị trí fresher, hợp tác và các chủ đề phần mềm.",
+        "emailLabel": "Email",
+        "githubLabel": "GitHub",
+        "locationLabel": "Địa điểm",
+        "availability": "Sẵn sàng cho cơ hội thực tập và fresher",
+        "responseNote": "Cách thuận tiện nhất để liên hệ với mình là qua email."
+    },
+    "Footer": {
+        "closing": "Cảm ơn bạn đã ghé xem những gì mình đang làm.",
+        "identity": "Công nghệ thông tin · UTC2",
+        "navigationTitle": "Khám phá",
+        "connectTitle": "Kết nối",
+        "linkedin": "LinkedIn · Sắp ra mắt",
+        "copyright": "Đã đăng ký bản quyền."
+    }
+}

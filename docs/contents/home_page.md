@@ -8,8 +8,8 @@ This document defines the English-first bilingual copy (`EN` primary, `VI` secon
 
 Core identity and contact data displayed on the Home page and reused across `About`, `Contact`, and the downloadable `.vcf` vCard:
 
-- **Primary Name (EN):** Nathan Tran
-- **Native Name (VI):** Trần Trọng Nguyên
+- **Primary Name (EN):** Xuân Tín
+- **Native Name (VI):** Đoàn Xuân Tín
 - **Target Role:** Software Engineer (Intern / Fresher)
 - **Location &amp; Timezone:** Ho Chi Minh City, Vietnam (`UTC +7`)
 - **University:**
@@ -18,8 +18,8 @@ Core identity and contact data displayed on the Home page and reused across `Abo
 - **Major:**
     - **EN:** Information Technology
     - **VI:** Công nghệ thông tin
-- **Email:** `trtrnguyen2505@gmail.com`
-- **GitHub:** `https://github.com/TTNguyen2505` (Username: `TTNguyen2505`)
+- **Email:** `tincute656@gmail.com`
+- **GitHub:** `https://github.com/tincute656-byte` (Username: `tincute656-byte`)
 - **LinkedIn:** _(Pending — shown as `LinkedIn (Soon)` / placeholder until URL is available)_
 - **Phone (for vCard):** `(+84) 386 093 067`
 - **Resume / CV File:** `/files/Tran-Trong-Nguyen-CV.pdf`
@@ -50,8 +50,8 @@ Four primary navigation links accompanied by a language toggle (`EN` default / `
     - **EN:** `Software Engineer (Intern / Fresher) · Ho Chi Minh City`
     - **VI:** `Software Engineer (Intern / Fresher) · TP. Hồ Chí Minh`
 - **Greeting / Display Headline:**
-    - **EN:** `Hi, I'm Nathan Tran (Trần Trọng Nguyên)`
-    - **VI:** `Chào, mình là Trần Trọng Nguyên (Nathan)`
+    - **EN:** `Hi, I'm Xuân Tín (Đoàn Xuân Tín)`
+    - **VI:** `Chào, mình là Đoàn Xuân Tín (Xuân Tín)`
 - **Short Bio (2 sentences):**
     - **EN:** I'm an Information Technology student at the University of Transport and Communications – Campus in Ho Chi Minh City. Aspiring to become a Software Engineer, I focus on building well-structured applications with thoughtful user experiences.
     - **VI:** Mình là sinh viên ngành Công nghệ thông tin tại Trường Đại học Giao thông Vận tải – Phân hiệu TP.HCM. Mình định hướng trở thành Software Engineer, tập trung xây dựng các ứng dụng có cấu trúc rõ ràng và trải nghiệm chỉn chu.
@@ -132,7 +132,7 @@ Four primary navigation links accompanied by a language toggle (`EN` default / `
     - **VI:** `Cảm ơn bạn đã ghé xem những gì mình đang làm.`
 - **Back-to-Top Action (Top-Right):** `↑` _(Smooth-scrolls to `#top`)_
 - **Directory Columns (3-Column Grid on Desktop/Tablet):**
-    1. **Identity (`Nathan Tran`):**
+    1. **Identity (`Xuân Tín`):**
         - `Software Engineer`
             - `↳ UTC2 · Information Technology`
             - `Ho Chi Minh City, Vietnam`
@@ -142,11 +142,11 @@ Four primary navigation links accompanied by a language toggle (`EN` default / `
             - `About` (`/about`)
             - `Contact` (`/contact`)
     3. **Connect (2×2 Grid on Desktop/Tablet; vertical list on Mobile):**
-        - `Email` (`mailto:trtrnguyen2505@gmail.com`)
-            - `GitHub` (`https://github.com/TTNguyen2505`)
+        - `Email` (`mailto:tincute656@gmail.com`)
+            - `GitHub` (`https://github.com/tincute656-byte`)
             - `LinkedIn (Soon)` _(Pending URL)_
             - `View my CV` (`/files/Tran-Trong-Nguyen-CV.pdf`)
-- **Oversized Wordmark:** `nathan tran`
+- **Oversized Wordmark:** `xuân tín`
 - **Bottom Pill Bar:**
-    - **Left:** `©2026 NATHAN TRAN` · `Trần Trọng Nguyên`
+    - **Left:** `©2026 XUÂN TÍN` · `Đoàn Xuân Tín`
     - **Right:** `UTC +7`
