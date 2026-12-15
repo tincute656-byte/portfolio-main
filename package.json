@@ -2,10 +2,12 @@
     "name": "portfolio",
     "version": "0.1.0",
     "private": true,
+    "type": "module",
     "scripts": {
         "dev": "next dev",
         "build": "next build",
         "start": "next start",
+        "test:unit": "node --test \"src/**/*.test.*\"",
         "test:e2e": "playwright test",
         "lint": "eslint .",
         "typecheck": "next typegen && tsc --noEmit",
@@ -40,7 +42,7 @@
         "tailwindcss": "4.3.3",
         "typescript": "^5"
     },
-    "packageManager": "pnpm@12.26.0",
+    "packageManager": "pnpm@12.29.0",
     "engines": {
         "node": ">=26"
     },

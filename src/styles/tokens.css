@@ -1,88 +1,305 @@
+/* Osmo Editorial · Seeds */
 :root {
+    --seed-charcoal: #1f1e1c;
+    --seed-violet: #6840ff;
+    --seed-lime: #a1ff61;
+    --seed-viewport-start: 25rem;
+    --seed-viewport-span-rem: 50;
+    --seed-display-min: 2rem;
+    --seed-headline-min: 1.75rem;
     --seed-space-unit: 0.25rem;
+    --seed-radius-base: 0.5rem;
+    --seed-shadow-y: 2px;
+    --seed-shadow-blur: 4px;
+    --seed-shadow-alpha: 0.06;
+    --seed-duration-unit: 20ms;
+    --seed-stagger-unit: 40ms;
+}
 
-    --neutral-paper: #f4f4f4;
-    --neutral-card: #eaeaea;
-    --neutral-white: #ffffff;
-    --neutral-charcoal: #1f1e1c;
-    --neutral-muted: #605e5b;
-    --neutral-muted-dark: #aeaba7;
-    --neutral-outline: #797774;
-    --neutral-outline-dark: #605e5b;
-    --neutral-line: #d8d6d2;
-    --neutral-line-dark: #3b3a36;
-    --brand-violet: #6840ff;
-    --brand-violet-deep: #5e32f5;
-    --brand-lime: #a1ff61;
-    --brand-coral: #f2543d;
-    --state-error: #ba1a1a;
+@media (prefers-reduced-motion: reduce) {
+    :root {
+        --seed-duration-unit: 0ms;
+        --seed-stagger-unit: 0ms;
+    }
+}
 
-    --space-1: calc(var(--seed-space-unit) * 1);
+/* Primitives */
+:root {
+    --neutral-white: #fff;
+    --neutral-off-white: #f4f4f4;
+    --neutral-100: #eaeaea;
+    --neutral-200: #d8d6d2;
+    --neutral-300: #aeaba7;
+    --neutral-400: #797774;
+    --neutral-500: #605e5b;
+    --neutral-600: #3b3a36;
+    --neutral-700: #353430;
+    --neutral-800: #2a2926;
+    --neutral-charcoal: var(--seed-charcoal);
+    --violet-100: #e6deff;
+    --violet-500: var(--seed-violet);
+    --violet-600: #5e32f5;
+    --lime-500: var(--seed-lime);
+    --lime-600: #9cfa5d;
+    --coral-500: #f2543d;
+    --red-600: #ba1a1a;
+
+    /* One shared 0–1rem step interpolates size, leading and tracking from 400 to 1200px. */
+    --fluid-step: clamp(0rem, calc((100vw - var(--seed-viewport-start)) / var(--seed-viewport-span-rem)), 1rem);
+    --size-display: calc(var(--seed-display-min) + 2.5 * var(--fluid-step));
+    --size-headline: calc(var(--seed-headline-min) + 1.25 * var(--fluid-step));
+    --line-display: calc(var(--size-display) + 0.25rem);
+    --line-headline: calc(2.125rem + 1.3125 * var(--fluid-step));
+    --track-display: calc(-0.0625rem - 0.09375 * var(--fluid-step));
+    --track-headline: calc(-0.046875rem - 0.046875 * var(--fluid-step));
+    --size-12: 0.75rem;
+    --size-13: 0.8125rem;
+    --size-14: 0.875rem;
+    --size-15: 0.9375rem;
+    --size-16: 1rem;
+    --size-18: 1.125rem;
+    --size-20: 1.25rem;
+    --size-24: 1.5rem;
+    --size-27: 1.6875rem;
+    --size-31: 1.9375rem;
+    --size-32: 2rem;
+    --size-38: 2.375rem;
+    --weight-regular: 400;
+    --weight-medium: 500;
+    --line-vi: 1.6;
+
+    --space-1: var(--seed-space-unit);
     --space-2: calc(var(--seed-space-unit) * 2);
+    --space-3: calc(var(--seed-space-unit) * 3);
     --space-4: calc(var(--seed-space-unit) * 4);
+    --space-5: calc(var(--seed-space-unit) * 5);
     --space-6: calc(var(--seed-space-unit) * 6);
     --space-8: calc(var(--seed-space-unit) * 8);
+    --space-10: calc(var(--seed-space-unit) * 10);
+    --space-11: calc(var(--seed-space-unit) * 11);
     --space-12: calc(var(--seed-space-unit) * 12);
     --space-16: calc(var(--seed-space-unit) * 16);
     --space-24: calc(var(--seed-space-unit) * 24);
+    --stroke-thin: 1px;
+    --stroke-strong: 1.5px;
+    --shape-sm: calc(var(--seed-radius-base) * 0.5);
+    --shape-base: var(--seed-radius-base);
+    --shape-md: calc(var(--seed-radius-base) * 1.5);
+    --shape-lg: calc(var(--seed-radius-base) * 2);
+    --shape-xl: calc(var(--seed-radius-base) * 3);
+    --shape-arch: calc(var(--seed-radius-base) * 6);
+    --shape-pill: 9999px;
+    --shadow-layer-near: 0 var(--seed-shadow-y) var(--seed-shadow-blur)
+        rgb(from var(--neutral-charcoal) r g b / var(--seed-shadow-alpha));
+    --shadow-layer-far: 0 calc(var(--seed-shadow-y) * 2) calc(var(--seed-shadow-blur) * 2)
+        rgb(from var(--neutral-charcoal) r g b / calc(var(--seed-shadow-alpha) * 0.5));
 
-    --radius-sm: 4px;
-    --radius-default: 8px;
-    --radius-md: 12px;
-    --radius-lg: 16px;
-    --radius-xl: 24px;
-    --radius-arch: 48px;
-    --radius-full: 9999px;
-
-    --type-family-sans: var(--font-inter), Inter, Arial, sans-serif;
-    --type-family-mono: var(--font-source-code), "Source Code Pro", monospace;
-    --type-family-hand: var(--font-caveat), Caveat, cursive;
-    --type-display: clamp(2rem, calc(2rem + (100vw - 25rem) * 0.05), 4.5rem);
-    --type-display-line-height: clamp(2.3rem, calc(2.3rem + (100vw - 25rem) * 0.05), 4.75rem);
-    --type-headline-lg: clamp(1.75rem, calc(1.75rem + (100vw - 25rem) * 0.025), 3rem);
-    --type-headline-lg-line-height: clamp(2.125rem, calc(2.125rem + (100vw - 25rem) * 0.02625), 3.4375rem);
-    --type-title: 1.5rem;
-    --type-body-lg: 1.125rem;
-    --type-body: 1rem;
-    --type-label: 0.875rem;
-    --type-mono: 0.75rem;
-
-    --container-max: 1200px;
-    --section-gap-y: 96px;
-    --card-padding: 24px;
-    --motion-state-duration: 120ms;
-    --motion-card-duration: 220ms;
-    --motion-surface-duration: 300ms;
-    --motion-ease-state: cubic-bezier(0.2, 0, 0, 1);
-    --motion-ease-surface: cubic-bezier(0.16, 1, 0.3, 1);
+    --time-6: calc(var(--seed-duration-unit) * 6);
+    --time-10: calc(var(--seed-duration-unit) * 10);
+    --time-11: calc(var(--seed-duration-unit) * 11);
+    --time-15: calc(var(--seed-duration-unit) * 15);
+    --time-stagger: var(--seed-stagger-unit);
+    --curve-standard: cubic-bezier(0.2, 0, 0, 1);
+    --curve-out: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-:root,
+/* Semantic roles · follow the OS until a page or section selects its own scheme. */
+:root {
+    color-scheme: light dark;
+}
+
 [data-theme='light'] {
-    --bg-page: var(--neutral-paper);
-    --bg-container: var(--neutral-card);
-    --bg-raised: var(--neutral-white);
-    --text-primary: var(--neutral-charcoal);
-    --text-secondary: var(--neutral-muted);
-    --text-on-dark: var(--neutral-paper);
-    --text-secondary-on-dark: var(--neutral-muted-dark);
-    --border-strong: var(--neutral-outline);
-    --border-subtle: var(--neutral-line);
+    color-scheme: light;
+    --outline-focus: var(--violet-500);
 }
 
 [data-theme='dark'] {
-    --bg-page: var(--neutral-charcoal);
-    --bg-container: #2a2926;
-    --bg-raised: #353430;
-    --text-primary: var(--neutral-paper);
-    --text-secondary: var(--neutral-muted-dark);
-    --text-on-dark: var(--neutral-paper);
-    --text-secondary-on-dark: var(--neutral-muted-dark);
-    --border-strong: var(--neutral-outline-dark);
-    --border-subtle: var(--neutral-line-dark);
+    color-scheme: dark;
+    --outline-focus: var(--lime-500);
 }
 
+:root,
+[data-theme='light'],
+[data-theme='dark'] {
+    --bg-page: light-dark(var(--neutral-off-white), var(--neutral-charcoal));
+    --bg-container: light-dark(var(--neutral-100), var(--neutral-800));
+    --bg-container-high: light-dark(var(--neutral-white), var(--neutral-700));
+    --text-primary: light-dark(var(--neutral-charcoal), var(--neutral-off-white));
+    --text-secondary: light-dark(var(--neutral-500), var(--neutral-300));
+    --border-strong: light-dark(var(--neutral-400), var(--neutral-500));
+    --border-subtle: light-dark(var(--neutral-200), var(--neutral-600));
+    --border-nav: color-mix(in srgb, var(--border-subtle) 80%, transparent);
+    --bg-nav-surface: color-mix(in srgb, var(--bg-container-high) 82%, transparent);
+    --bg-placeholder: var(--bg-container);
+    --text-placeholder: var(--text-secondary);
+}
+
+:root {
+    --bg-home-hero: var(--neutral-white);
+    --text-home-hero: #141414;
+    --text-home-hero-muted: #6b6b66;
+    --accent-home-hero-blue: #1f3dff;
+    --accent-home-hero-blue-soft: #8cc2ff;
+    --border-home-hero: #141414;
+    --bg-accent: var(--violet-500);
+    --bg-accent-pressed: var(--violet-600);
+    --bg-accent-subtle: var(--violet-100);
+    --text-on-accent: var(--neutral-white);
+    --text-on-accent-subtle: var(--neutral-charcoal);
+    --bg-selection: var(--lime-500);
+    --bg-selection-pressed: var(--lime-600);
+    --text-on-selection: var(--neutral-charcoal);
+    --bg-coral-cta: var(--coral-500);
+    --text-on-coral-cta: var(--neutral-charcoal);
+    --bg-error: var(--red-600);
+    --text-on-error: var(--neutral-white);
+    --bg-scrim: color-mix(in srgb, var(--neutral-charcoal) 42%, transparent);
+    --outline-focus: var(--violet-500);
+    --text-accent: var(--violet-500);
+    --bg-nav-active: var(--neutral-charcoal);
+    --text-on-nav-active: var(--neutral-white);
+    --bg-badge-accent: var(--bg-accent-subtle);
+    --text-badge-accent: var(--violet-600);
+    --bg-badge-positive: var(--bg-selection);
+    --text-badge-positive: var(--text-on-selection);
+
+    --type-family-sans: var(--font-inter, Inter), system-ui, sans-serif;
+    --type-family-mono: var(--font-jetbrains-mono, 'JetBrains Mono'), monospace;
+    --type-family-annotation: var(--font-caveat, Caveat), var(--type-family-sans);
+    --type-weight-heading: var(--weight-medium);
+    --type-weight-body: var(--weight-regular);
+    --type-weight-label: var(--weight-medium);
+    --type-hero: var(--size-display);
+    --leading-display: var(--line-display);
+    --tracking-display: var(--track-display);
+    --type-headline-lg: var(--size-headline);
+    --leading-headline-lg: var(--line-headline);
+    --tracking-headline-lg: var(--track-headline);
+    --type-headline-md: var(--size-32);
+    --leading-headline-md: var(--size-38);
+    --tracking-headline-md: -0.046875rem;
+    --type-title-lg: var(--size-24);
+    --leading-title-lg: var(--size-31);
+    --tracking-title-lg: -0.01875rem;
+    --type-body-lg: var(--size-18);
+    --leading-body-lg: var(--size-27);
+    --type-body-md: var(--size-16);
+    --leading-body-md: var(--size-24);
+    --type-label-md: var(--size-14);
+    --leading-label-md: var(--size-18);
+    --type-label-sm: var(--size-13);
+    --leading-label-sm: var(--size-16);
+    --tracking-label-sm: 0.0125rem;
+    --type-mono-sm: var(--size-12);
+    --leading-mono-sm: var(--size-15);
+    --tracking-mono-sm: 0.03125rem;
+    --type-annotation: var(--size-20);
+    --leading-annotation: var(--size-24);
+
+    --container-max: 75rem;
+    --reading-max: 42rem;
+    --page-gutter: var(--space-4);
+    --section-gap-y: var(--space-12);
+    --comparison-columns: 1;
+    --comparison-gap: var(--space-4);
+    --label-gap: var(--space-1);
+    --card-gap: var(--space-4);
+    --card-padding: var(--space-4);
+    --card-inset: var(--space-2);
+    --media-radius: var(--shape-base);
+    --card-radius: var(--shape-lg);
+    --control-radius: var(--shape-pill);
+    --control-height-small: var(--space-8);
+    --control-height-medium: var(--space-11);
+    --control-height-large: var(--space-12);
+    --icon-size-small: var(--space-4);
+    --icon-size-medium: var(--space-5);
+    --icon-size-large: var(--space-6);
+    --focus-ring-width: 3px;
+    --focus-ring-offset: var(--space-1);
+    --mobile-menu-type: clamp(2.2rem, 10vw, 4rem);
+    --footer-wordmark-type: clamp(6rem, 22vw, 18rem);
+    --footer-closing-type: clamp(1.6rem, 3.7vw, 3rem);
+    --footer-padding-block: clamp(2.5rem, 6vw, 5rem);
+    --about-intro-tilt: 1.2deg;
+    --about-workflow-tilt: -1deg;
+    --about-intro-media-height: clamp(20rem, 42vw, 34rem);
+    --about-intro-mobile-media-height: clamp(20rem, 86vw, 28rem);
+    --contact-profile-portrait-height: clamp(14rem, 65vw, 22rem);
+    --about-workflow-media-height: clamp(20rem, 39vw, 31rem);
+    --about-workflow-mobile-media-height: clamp(20rem, 84vw, 26rem);
+    --home-hero-media-height: clamp(22rem, 47vw, 34rem);
+    --home-featured-deck-height: 34rem;
+    --home-project-card-max-width: 46rem;
+    --home-project-card-media-height: clamp(15rem, 35vw, 25rem);
+    --home-featured-note-width: 11rem;
+    --home-deck-side-width: min(27%, 17rem);
+    --home-deck-side-top: 15%;
+    --home-deck-side-height: 62%;
+    --home-deck-side-rotation: 7deg;
+    --home-deck-side-hover-rotation: 4deg;
+    --home-deck-side-left-rotation: -7deg;
+    --home-deck-side-left-hover-rotation: -4deg;
+    --home-deck-side-y-offset: var(--space-2);
+    --home-deck-preview-opacity: 0.55;
+    --home-about-section-min-height: clamp(30rem, 52vw, 42rem);
+    --home-about-copy-max-width: 42rem;
+    --home-hero-overlay-max-width: 18rem;
+    --project-preview-height: clamp(19rem, 35vw, 27rem);
+    --project-mobile-preview-height: clamp(15rem, 52vw, 22rem);
+    --project-list-max-height: min(72vh, 49rem);
+    --project-sticky-offset: calc(var(--control-height-medium) + var(--space-4));
+    --bg-button-light: var(--neutral-white);
+    --text-on-button-light: var(--neutral-charcoal);
+    --showcase-radius: var(--shape-arch);
+    --elevation-card: none;
+    --elevation-overlay: var(--shadow-layer-near), var(--shadow-layer-far);
+
+    --motion-state-duration: var(--time-6);
+    --motion-accordion-duration: var(--time-10);
+    --motion-lift-duration: var(--time-11);
+    --motion-enter-duration: var(--time-15);
+    --motion-sequence-step: var(--time-stagger);
+    --motion-sequence-max: calc(3 * var(--time-stagger));
+    --motion-ease-state: var(--curve-standard);
+    --motion-ease-enter: var(--curve-out);
+}
+
+/* Inter's stacked Vietnamese marks extend above the default heading line boxes. */
 html[lang='vi'] {
-    --type-display-line-height: clamp(2.45rem, calc(2.45rem + (100vw - 25rem) * 0.05), 4.95rem);
-    --type-headline-lg-line-height: clamp(2.2rem, calc(2.2rem + (100vw - 25rem) * 0.02625), 3.52rem);
+    --leading-display: var(--line-vi);
+    --leading-headline-lg: var(--line-vi);
+    --leading-headline-md: var(--line-vi);
+    --leading-title-lg: var(--line-vi);
+}
+
+@media (width >= 48rem) {
+    :root {
+        --page-gutter: var(--space-6);
+        --section-gap-y: var(--space-16);
+        --comparison-columns: 2;
+        --comparison-gap: var(--space-6);
+        --card-padding: var(--space-6);
+    }
+}
+
+@media (width >= 75rem) {
+    :root {
+        --page-gutter: var(--space-16);
+        --section-gap-y: var(--space-24);
+        --comparison-columns: 3;
+        --comparison-gap: var(--space-8);
+    }
+}
+
+@media (width <= 47.999rem) {
+    :root {
+        --home-hero-media-height: 24rem;
+        --home-featured-deck-height: auto;
+        --home-project-card-media-height: 15rem;
+        --home-about-section-min-height: 36rem;
+        --home-deck-side-top: 6%;
+        --home-deck-side-height: 88%;
+        --project-preview-height: var(--project-mobile-preview-height);
+    }
 }

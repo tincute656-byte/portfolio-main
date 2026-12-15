@@ -1,18 +1,11 @@
 import {getRequestConfig} from 'next-intl/server'
-import {hasLocale} from 'next-intl'
 import {routing} from './routing'
-
-const messages = {
-    en: () => import('../messages/en.json'),
-    vi: () => import('../messages/vi.json')
-}
 
 export default getRequestConfig(async ({requestLocale}) => {
     const requestedLocale = await requestLocale
-    const locale = hasLocale(routing.locales, requestedLocale) ? requestedLocale : routing.defaultLocale
+    const locale = routing.locales.find((supported) => supported === requestedLocale) ?? routing.defaultLocale
+    const messages =
+        locale === 'vi' ? (await import('../messages/vi.json')).default : (await import('../messages/en.json')).default
 
-    return {
-        locale,
-        messages: (await messages[locale]()).default
-    }
+    return {locale, messages}
 })

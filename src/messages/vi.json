@@ -1,82 +1,170 @@
 {
-    "Metadata": {
-        "title": "Xuân Tín — Kỹ sư phần mềm",
-        "description": "Sinh viên Công nghệ thông tin xây dựng phần mềm có cấu trúc và trải nghiệm chỉn chu tại TP. Hồ Chí Minh."
+    "metadata": {
+        "title": "Kỹ sư phần mềm",
+        "description": "Dự án, cách làm việc và thông tin liên hệ.",
+        "pages": {
+            "home": {
+                "title": "Kỹ sư phần mềm",
+                "description": "Sinh viên Công nghệ thông tin tập trung xây dựng ứng dụng có cấu trúc rõ ràng và trải nghiệm chỉn chu."
+            },
+            "projects": {
+                "title": "Dự án",
+                "description": "Các dự án phần mềm học thuật và cá nhân với C++, ứng dụng desktop và website song ngữ."
+            },
+            "about": {
+                "title": "Giới thiệu",
+                "description": "Cách làm kỹ thuật, tinh thần cộng tác, học vấn và định hướng nghề nghiệp."
+            },
+            "contact": {
+                "title": "Liên hệ",
+                "description": "Thông tin liên hệ và hồ sơ mạng xã hội để trao đổi công việc và cơ hội nghề nghiệp."
+            }
+        }
     },
-    "Navigation": {
+    "navigation": {
         "home": "Trang chủ",
         "projects": "Dự án",
         "about": "Giới thiệu",
         "contact": "Liên hệ",
-        "openMenu": "Mở điều hướng",
-        "closeMenu": "Đóng điều hướng",
-        "mainNavigation": "Điều hướng chính",
-        "mobileNavigation": "Điều hướng trên điện thoại",
-        "skipToContent": "Bỏ qua điều hướng",
-        "language": "Ngôn ngữ"
+        "landmark": "Điều hướng chính",
+        "languageLabel": "Ngôn ngữ",
+        "menu": "Mở menu điều hướng",
+        "closeMenu": "Đóng menu điều hướng",
+        "skip": "Bỏ qua đến nội dung chính",
+        "dialogTitle": "Điều hướng trang",
+        "dialogDescription": "Chọn một trang hoặc đổi ngôn ngữ của website.",
+        "brandHome": "Trang chủ của Đoàn Xuân Tín"
     },
-    "Common": {
-        "viewProject": "Chọn dự án",
-        "sourceCode": "Mở hồ sơ GitHub",
-        "visitWebsite": "Truy cập website",
+    "common": {
+        "viewProject": "Xem dự án",
+        "projectPreview": "Bản xem trước dự án {name}",
+        "portraitPreview": "Khung chân dung của {name}",
+        "aboutPreview": "Hình nền kiến trúc trừu tượng",
         "viewAllProjects": "Xem tất cả dự án",
-        "moreAboutMe": "Tìm hiểu về mình",
+        "viewSource": "Xem mã nguồn",
+        "visitWebsite": "Truy cập trang web",
+        "myRole": "Vai trò của tôi",
+        "selected": "Đang chọn",
+        "previous": "Dự án trước",
+        "next": "Dự án tiếp theo",
+        "comingSoon": "Sắp ra mắt",
+        "project": "Dự án",
+        "featuredProject": "Dự án nổi bật",
         "contactMe": "Liên hệ với mình",
-        "sendEmail": "Gửi email cho mình",
-        "backToTop": "Lên đầu trang",
-        "soon": "Sắp ra mắt",
-        "selected": "Đang chọn"
+        "viewCv": "Xem CV"
     },
-    "HomePage": {
-        "metadataTitle": "Trang chủ",
-        "scrollCta": "Khám phá dự án",
-        "universityLabel": "Đang học tại",
-        "quoteLabel": "Câu nhắc nhở yêu thích",
-        "featuredEyebrow": "Dự án tiêu biểu",
-        "featuredTitle": "Những dự án được làm bằng sự chỉn chu.",
-        "featuredNote": "Một vài dự án đáng để khám phá kỹ hơn.",
-        "aboutEyebrow": "Một chút về mình",
-        "aboutTitle": "Mình thích biến điều phức tạp thành dễ hiểu.",
-        "aboutCta": "Tìm hiểu thêm",
-        "avatarLabel": "Ảnh đại diện tạm thời của Xuân Tín"
+    "home": {
+        "greeting": "Chào, mình là",
+        "subtitle": "Software Engineer (Intern / Fresher) · UTC2 · TP. Hồ Chí Minh",
+        "scroll": "Cuộn để xem thêm",
+        "portraitAlt": "Chân dung {name}",
+        "formalNote": "Công nghệ thông tin · UTC2",
+        "tipHat": "Nâng mũ chào",
+        "hiCallout": "Chào, mình là Tín",
+        "quipOne": "Mình kiểm tra cả trường hợp biên.",
+        "quipTwo": "Cả hai trục, dĩ nhiên rồi.",
+        "quipThree": "Lệch 1 px thì sửa 1 px.",
+        "tagOne": "chế độ nghiêm ngặt",
+        "tagTwo": "cả hai trục",
+        "tagThree": "±1 px",
+        "featuredTitle": "Dự án nổi bật",
+        "featuredNote": "2 dự án tiêu biểu sẵn sàng khám phá",
+        "featuredMobileNote": "2 dự án tiêu biểu · vuốt để khám phá",
+        "carouselRole": "băng chuyền dự án",
+        "deckStatus": "Dự án {index} trên {total}: {title}",
+        "aboutBadge": "Về mình",
+        "aboutTagline": "Có cấu trúc, dễ mở rộng và tối ưu cho làm việc nhóm.",
+        "aboutTitle": "Một chút về mình và cách làm việc",
+        "aboutCopy": "Mình bắt đầu mỗi dự án bằng việc thiết kế cấu trúc và ranh giới rõ ràng để mã nguồn luôn sạch sẽ, dễ bảo trì và sẵn sàng mở rộng.",
+        "aboutAction": "Tìm hiểu thêm"
     },
-    "ProjectsPage": {
-        "metadataTitle": "Dự án",
+    "projects": {
         "title": "Dự án",
-        "subtitle": "Các dự án phần mềm học thuật và cá nhân—từ hệ thống C++ tầng thấp đến ứng dụng desktop và web.",
-        "selectedProject": "Xem trước dự án",
-        "myRole": "Vai trò của mình",
-        "technologies": "Công nghệ",
-        "chooseProject": "Chọn dự án để xem chi tiết",
-        "projectCount": "{count, plural, one {# dự án} other {# dự án}}"
+        "description": "Tổng hợp các dự án học thuật và cá nhân—từ hệ thống C++ tầng thấp đến ứng dụng desktop lai và web.",
+        "listLabel": "Danh sách dự án",
+        "previewLabel": "Bản xem trước dự án đang chọn",
+        "selectionHint": "Tập trung hoặc chọn một dự án để cập nhật phần xem trước.",
+        "selectedProject": "Dự án đang chọn",
+        "selectedProjectCount": "Dự án {index} trên {total}",
+        "count": "dự án",
+        "emptyWebsite": "Dự án này hiện chưa có trang web công khai."
     },
-    "AboutPage": {
-        "metadataTitle": "Giới thiệu",
-        "eyebrow": "Cách mình suy nghĩ và làm việc",
-        "workflowEyebrow": "Phối hợp · Quy trình kỹ thuật",
-        "planEyebrow": "Định hướng tương lai",
+    "about": {
+        "eyebrow": "Giới thiệu · Cách làm kỹ thuật",
+        "title": "Biến những bài toán rời rạc thành hệ thống rõ ràng và dễ bảo trì...",
+        "story": "Điều khiến mình gắn bó với Kỹ thuật phần mềm là quá trình biến những bài toán phức tạp, rời rạc thành các hệ thống có cấu trúc rõ ràng và dễ bảo trì—từ việc xử lý dữ liệu nhị phân ở tầng thấp bằng C++ cho đến thiết kế giao diện web và desktop trực quan.",
+        "attribution": "Bởi Đoàn Xuân Tín (Doan Xuan Tin)",
+        "introDetailsLabel": "Học vấn và lĩnh vực kỹ thuật quan tâm",
+        "howEyebrow": "Cách mình làm việc · Quy trình kỹ thuật",
+        "howTitle": "Cấu trúc rõ ràng từ đầu giúp tránh xung đột về sau.",
+        "howCopy": "Phần mềm tốt bắt đầu từ sự đồng thuận rõ ràng giữa các thành viên. Mình tập trung thiết lập quy ước chung và ranh giới rành mạch ngay từ đầu để cả nhóm có thể làm việc độc lập, giảm va chạm—giữ cho quá trình phối hợp mượt mà, review code mang tính xây dựng và cùng nhau tiến bước.",
+        "workflowVisualLabel": "Sơ đồ quy trình kỹ thuật gồm ba bước",
+        "workflowStepOne": "Làm rõ bài toán",
+        "workflowStepTwo": "Thống nhất ranh giới",
+        "workflowStepThree": "Review và bàn giao",
+        "workflowTagsLabel": "Thực hành trong quy trình kỹ thuật",
+        "workflowTagOne": "include/ · src/",
+        "workflowTagTwo": "Git Flow",
+        "workflowTagThree": "WordSprint & BMP24 Processor",
+        "planEyebrow": "2026–2033 · Lộ trình nghề nghiệp",
         "planTitle": "Kế hoạch của mình",
-        "planContextLabel": "Điều mình đang hướng tới",
-        "contactPrompt": "Bạn đang tìm một kỹ sư coi trọng kiến trúc rõ ràng và tinh thần làm việc nhóm? Kết nối với mình nhé.",
-        "githubAttribution": "Xuân Tín · Đoàn Xuân Tín"
+        "planSubtitle": "Từ nền tảng cốt lõi đến dẫn dắt kỹ thuật.",
+        "planContext": "Khi AI dần tự động hóa việc viết mã lặp lại, giá trị cốt lõi của kỹ sư phần mềm dịch chuyển sang phân tích bài toán, thiết kế kiến trúc hệ thống, kiểm chứng và tư duy ra quyết định.",
+        "timelineLabel": "Năm dấu mốc nghề nghiệp từ 2026 đến 2033",
+        "ctaEyebrow": "Cùng xây dựng phần mềm chỉn chu",
+        "cta": "Bạn đang tìm kiếm một thực tập sinh hoặc fresher Software Engineer coi trọng kiến trúc rõ ràng và tinh thần làm việc nhóm? Hãy kết nối với mình nhé."
     },
-    "ContactPage": {
-        "metadataTitle": "Liên hệ",
-        "eyebrow": "Gửi lời chào",
-        "title": "Cùng xây dựng điều hữu ích.",
-        "intro": "Mình sẵn sàng trao đổi về cơ hội thực tập, vị trí fresher, hợp tác và các chủ đề phần mềm.",
-        "emailLabel": "Email",
-        "githubLabel": "GitHub",
-        "locationLabel": "Địa điểm",
-        "availability": "Sẵn sàng cho cơ hội thực tập và fresher",
-        "responseNote": "Cách thuận tiện nhất để liên hệ với mình là qua email."
+    "contact": {
+        "eyebrow": "Danh thiếp điện tử · Sẵn sàng cho NFC",
+        "title": "Liên hệ",
+        "description": "Lưu nhanh danh thiếp vào điện thoại hoặc kết nối với mình qua các kênh bên dưới.",
+        "save": "Lưu danh bạ (.vcf)",
+        "email": "Email",
+        "github": "GitHub",
+        "facebook": "Facebook",
+        "instagram": "Instagram",
+        "linkedin": "LinkedIn",
+        "linkedinSoon": "LinkedIn (sắp có)",
+        "location": "TP. Hồ Chí Minh, Việt Nam · UTC +7",
+        "cardNote": "Một chút về những gì mình đang xây dựng",
+        "availability": "Sẵn sàng cho cơ hội Software Engineer Intern và Fresher"
     },
-    "Footer": {
+    "footer": {
         "closing": "Cảm ơn bạn đã ghé xem những gì mình đang làm.",
-        "identity": "Công nghệ thông tin · UTC2",
-        "navigationTitle": "Khám phá",
-        "connectTitle": "Kết nối",
-        "linkedin": "LinkedIn · Sắp ra mắt",
-        "copyright": "Đã đăng ký bản quyền."
+        "identity": "Đoàn Xuân Tín",
+        "navigation": "Điều hướng",
+        "connect": "Kết nối",
+        "linkedinSoon": "LinkedIn (sắp có)",
+        "cv": "Xem CV",
+        "utc": "UTC +7",
+        "backToTop": "Về đầu trang",
+        "brand": "Osmo Editorial"
+    },
+    "roadmap": {
+        "01": {
+            "period": "Năm 0–1 · 2026–2027",
+            "title": "Nền tảng Khoa học máy tính & Junior Engineer",
+            "description": "Hoàn thành chương trình CNTT tại UTC2 và gia nhập đội ngũ ở vị trí Intern/Fresher. Nắm vững cấu trúc dữ liệu, giải thuật, OOP, hệ điều hành và mạng máy tính, đồng thời tận dụng AI để tăng tốc học tập qua việc đọc hiểu và kiểm chứng kỹ lưỡng."
+        },
+        "02": {
+            "period": "Năm 1–2 · 2027–2028",
+            "title": "Full-stack & Làm chủ sản phẩm",
+            "description": "Chuyển dịch từ đồ án học thuật sang hệ thống vận hành thực tế. Chịu trách nhiệm trọn vẹn từ backend API, cơ sở dữ liệu quan hệ đến giao diện frontend với kiểm thử tự động tin cậy và tài liệu rõ ràng."
+        },
+        "03": {
+            "period": "Năm 2–4 · 2028–2030",
+            "title": "Kỹ sư tầm trung & Tích hợp AI",
+            "description": "Đào sâu kiến thức về hệ thống phân tán, tối ưu hiệu năng API và triển khai đám mây. Tích lũy kinh nghiệm tích hợp luồng xử lý LLM, tìm kiếm ngữ nghĩa và quy trình đánh giá vào các luồng dữ liệu sản phẩm bền vững."
+        },
+        "04": {
+            "period": "Năm 4–6 · 2030–2032",
+            "title": "Kiến trúc hệ thống & Hướng dẫn kỹ thuật",
+            "description": "Dẫn dắt thiết kế kiến trúc cho các ứng dụng đa dịch vụ, cân bằng giữa khả năng mở rộng, độ trễ, bảo mật và tính bảo trì, đồng thời hướng dẫn kỹ sư trẻ về chất lượng mã nguồn và gỡ lỗi."
+        },
+        "05": {
+            "period": "Năm 6–7 · 2032–2033",
+            "title": "Senior Software Engineer",
+            "description": "Đảm nhận vai trò trụ cột kỹ thuật gắn kết kiến trúc phần mềm với mục tiêu sản phẩm dài hạn—giải quyết các bài toán phức tạp có tác động lớn, bảo vệ độ tin cậy và nhân rộng tốc độ cho cả đội ngũ."
+        }
     }
 }

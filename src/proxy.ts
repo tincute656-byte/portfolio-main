@@ -1,8 +1,18 @@
 import createMiddleware from 'next-intl/middleware'
-import {routing} from './i18n/routing'
+import {NextResponse, type NextRequest} from 'next/server'
+import {routing, type Locale} from '@/i18n/routing'
 
-export default createMiddleware(routing)
+const handleI18nRouting = createMiddleware(routing)
+
+export default function proxy(request: NextRequest) {
+    const firstSegment = request.nextUrl.pathname.split('/')[1]
+    if (/^[a-z]{2}$/iu.test(firstSegment) && !routing.locales.includes(firstSegment as Locale)) {
+        return NextResponse.next()
+    }
+
+    return handleI18nRouting(request)
+}
 
 export const config = {
-    matcher: '/((?!api|trpc|_next|_vercel|.*\\..*).*)'
+    matcher: ['/((?!api|_next|_vercel|.*\\..*).*)']
 }

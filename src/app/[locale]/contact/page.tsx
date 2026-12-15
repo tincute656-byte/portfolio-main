@@ -1,65 +1,61 @@
-import type {Metadata} from 'next'
 import {getTranslations, setRequestLocale} from 'next-intl/server'
-import {ArrowRightIcon, ExternalIcon, GithubIcon, MailIcon} from '@/components/ui/Icons'
-import {profile, type Locale} from '@/data/portfolio'
+import {Container} from '@/components/ui/Container'
+import {ContactChannels} from '@/components/sections/contact/ContactChannels'
+import {ContactPageHeader} from '@/components/sections/contact/ContactPageHeader'
+import {ContactProfile} from '@/components/sections/contact/ContactProfile'
+import {profile} from '@/content/profile'
+import type {Locale} from '@/i18n/routing'
+import {createPageMetadata} from '@/lib/site-metadata.mjs'
 
-type PageProps = {
-    params: Promise<{locale: string}>
-}
-
-export async function generateMetadata({params}: PageProps): Promise<Metadata> {
+export async function generateMetadata({params}: PageProps<'/[locale]/contact'>) {
     const {locale} = await params
-    const t = await getTranslations({locale, namespace: 'ContactPage'})
-    const siteUrl = process.env.NEXT_PUBLIC_SITE_URL
-    const pathname = '/' + locale + '/contact'
-
-    return {
-        title: `${profile.name} — ${t('metadataTitle')}`,
-        description: t('intro'),
-        alternates: {
-            ...(siteUrl ? {canonical: new URL(pathname, siteUrl).toString()} : {}),
-            languages: {
-                en: siteUrl ? new URL('/en/contact', siteUrl).toString() : '/en/contact',
-                vi: siteUrl ? new URL('/vi/contact', siteUrl).toString() : '/vi/contact'
-            }
-        }
-    }
+    const currentLocale = locale as Locale
+    const t = await getTranslations({locale, namespace: 'metadata.pages.contact'})
+    return createPageMetadata({
+        locale: currentLocale,
+        path: '/contact',
+        title: t('title'),
+        description: t('description'),
+        name: profile.name[currentLocale]
+    })
 }
 
-export default async function ContactPage({params}: PageProps) {
-    const {locale: rawLocale} = await params
-    const locale = rawLocale as Locale
+export default async function ContactPage({params}: PageProps<'/[locale]/contact'>) {
+    const {locale} = await params
+    const currentLocale = locale as Locale
     setRequestLocale(locale)
-    const t = await getTranslations({locale, namespace: 'ContactPage'})
+    const t = await getTranslations('contact')
+    const common = await getTranslations('common')
 
     return (
-        <section className="page-container inner-page contact-page">
-            <div className="contact-heading">
-                <p className="eyebrow">{t('eyebrow')} <span>·</span> {profile.location[locale]}</p>
-                <h1>{t('title')}</h1>
-                <p>{t('intro')}</p>
-                <span className="availability-badge"><i />{t('availability')}</span>
-            </div>
-            <div className="contact-grid">
-                <a className="contact-card contact-card-primary" href={'mailto:' + profile.email}>
-                    <span className="contact-card-icon"><MailIcon /></span>
-                    <span className="eyebrow">{t('emailLabel')}</span>
-                    <strong>{profile.email}</strong>
-                    <span className="contact-card-action">{t('responseNote')} <ArrowRightIcon /></span>
-                </a>
-                <a className="contact-card" href={profile.github} target="_blank" rel="noreferrer">
-                    <span className="contact-card-icon"><GithubIcon /></span>
-                    <span className="eyebrow">{t('githubLabel')}</span>
-                    <strong>{profile.github.replace('https://github.com/', '')}</strong>
-                    <span className="contact-card-action">{profile.github.replace('https://', '')} <ExternalIcon /></span>
-                </a>
-                <div className="contact-location-card">
-                    <span className="eyebrow">{t('locationLabel')}</span>
-                    <strong>{profile.location[locale]}</strong>
-                    <span>{profile.timezone}</span>
-                    <div className="location-orbit" aria-hidden="true">VN</div>
+        <div className="page page--contact">
+            <Container>
+                <ContactPageHeader eyebrow={t('eyebrow')} title={t('title')} description={t('description')} />
+                <div className="contact-layout">
+                    <ContactProfile
+                        locale={currentLocale}
+                        availability={t('availability')}
+                        emailLabel={t('email')}
+                        githubLabel={t('github')}
+                        linkedinLabel={t('linkedin')}
+                        linkedinSoonLabel={t('linkedinSoon')}
+                        facebookLabel={t('facebook')}
+                        instagramLabel={t('instagram')}
+                        portraitLabel={common('portraitPreview', {name: profile.name[currentLocale]})}
+                        saveLabel={t('save')}
+                    />
+                    <ContactChannels
+                        emailLabel={t('email')}
+                        githubLabel={t('github')}
+                        facebookLabel={t('facebook')}
+                        instagramLabel={t('instagram')}
+                        linkedinLabel={t('linkedin')}
+                        linkedinSoonLabel={t('linkedinSoon')}
+                        location={t('location')}
+                        note={t('cardNote')}
+                    />
                 </div>
-            </div>
-        </section>
+            </Container>
+        </div>
     )
 }

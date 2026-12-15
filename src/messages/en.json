@@ -1,82 +1,170 @@
 {
-    "Metadata": {
-        "title": "Xuân Tín — Software Engineer",
-        "description": "Information Technology student building structured, thoughtful software in Ho Chi Minh City."
+    "metadata": {
+        "title": "Software Engineer",
+        "description": "Projects, engineering practice, and contact information.",
+        "pages": {
+            "home": {
+                "title": "Software Engineer",
+                "description": "Information Technology student focused on building well-structured applications and thoughtful user experiences."
+            },
+            "projects": {
+                "title": "Projects",
+                "description": "Academic and personal software projects spanning C++, desktop applications, and bilingual web experiences."
+            },
+            "about": {
+                "title": "About",
+                "description": "Engineering practice, collaboration, education, and career direction."
+            },
+            "contact": {
+                "title": "Contact",
+                "description": "Contact details and social profiles for professional conversations and opportunities."
+            }
+        }
     },
-    "Navigation": {
+    "navigation": {
         "home": "Home",
         "projects": "Projects",
         "about": "About",
         "contact": "Contact",
-        "openMenu": "Open navigation",
-        "closeMenu": "Close navigation",
-        "mainNavigation": "Main navigation",
-        "mobileNavigation": "Mobile navigation",
-        "skipToContent": "Skip to content",
-        "language": "Language"
+        "landmark": "Primary navigation",
+        "languageLabel": "Language",
+        "menu": "Open navigation menu",
+        "closeMenu": "Close navigation menu",
+        "skip": "Skip to main content",
+        "dialogTitle": "Site navigation",
+        "dialogDescription": "Choose a page or switch the site language.",
+        "brandHome": "Doan Xuan Tin home"
     },
-    "Common": {
-        "viewProject": "Select project",
-        "sourceCode": "Visit GitHub profile",
-        "visitWebsite": "Visit website",
+    "common": {
+        "viewProject": "View project",
+        "projectPreview": "Preview of {name}",
+        "portraitPreview": "Portrait placeholder for {name}",
+        "aboutPreview": "Abstract architectural backdrop",
         "viewAllProjects": "View all projects",
-        "moreAboutMe": "More about me",
-        "contactMe": "Contact me",
-        "sendEmail": "Send me an email",
-        "backToTop": "Back to top",
-        "soon": "Coming soon",
-        "selected": "Selected"
-    },
-    "HomePage": {
-        "metadataTitle": "Home",
-        "scrollCta": "Explore my work",
-        "universityLabel": "Studying at",
-        "quoteLabel": "A reminder I like",
-        "featuredEyebrow": "Selected work",
-        "featuredTitle": "Projects built with care.",
-        "featuredNote": "A couple of projects worth a closer look.",
-        "aboutEyebrow": "A little about me",
-        "aboutTitle": "I like making complex things feel clear.",
-        "aboutCta": "Get to know me",
-        "avatarLabel": "Xuân Tín avatar placeholder"
-    },
-    "ProjectsPage": {
-        "metadataTitle": "Projects",
-        "title": "Projects",
-        "subtitle": "A collection of academic and personal software projects—from low-level C++ systems to desktop and web applications.",
-        "selectedProject": "Project preview",
+        "viewSource": "View source code",
+        "visitWebsite": "Visit website",
         "myRole": "My role",
-        "technologies": "Built with",
-        "chooseProject": "Choose a project to see its details",
-        "projectCount": "{count, plural, one {# project} other {# projects}}"
+        "selected": "Selected",
+        "previous": "Previous project",
+        "next": "Next project",
+        "comingSoon": "Coming soon",
+        "project": "Project",
+        "featuredProject": "Featured project",
+        "contactMe": "Contact me",
+        "viewCv": "View CV"
     },
-    "AboutPage": {
-        "metadataTitle": "About",
-        "eyebrow": "How I think and work",
-        "workflowEyebrow": "Collaboration · Engineering workflow",
-        "planEyebrow": "Looking ahead",
+    "home": {
+        "greeting": "Hi, I'm",
+        "subtitle": "Software Engineer (Intern / Fresher) · UTC2 · Ho Chi Minh City",
+        "scroll": "Scroll to view more",
+        "portraitAlt": "Portrait of {name}",
+        "formalNote": "Information Technology · UTC2",
+        "tipHat": "Tip the hat",
+        "hiCallout": "Hi, I'm Tín",
+        "quipOne": "I test the edge cases.",
+        "quipTwo": "Both axes, naturally.",
+        "quipThree": "±1px, then ship.",
+        "tagOne": "strict mode",
+        "tagTwo": "both axes",
+        "tagThree": "±1px",
+        "featuredTitle": "Featured Projects",
+        "featuredNote": "2 core projects ready to inspect",
+        "featuredMobileNote": "2 core projects · swipe to inspect",
+        "carouselRole": "project carousel",
+        "deckStatus": "Project {index} of {total}: {title}",
+        "aboutBadge": "About me",
+        "aboutTagline": "Structured, scalable, and built for teams.",
+        "aboutTitle": "A bit about me and my craft",
+        "aboutCopy": "I start every project by designing clear structures and boundaries so the codebase stays clean, maintainable, and ready to scale.",
+        "aboutAction": "More about me"
+    },
+    "projects": {
+        "title": "Projects",
+        "description": "A collection of academic and personal software projects—from low-level C++ systems to hybrid desktop and web applications.",
+        "listLabel": "Project list",
+        "previewLabel": "Selected project preview",
+        "selectionHint": "Focus or select a project to update its preview.",
+        "selectedProject": "Selected project",
+        "selectedProjectCount": "Project {index} of {total}",
+        "count": "projects",
+        "emptyWebsite": "No public website is available for this project yet."
+    },
+    "about": {
+        "eyebrow": "About · Engineering practice",
+        "title": "Turning unstructured problems into clean, maintainable systems...",
+        "story": "What draws me to Software Engineering is the craft of turning complex, unstructured problems into clean, maintainable systems—whether that means parsing raw binary image data in C++ or designing responsive web and desktop interfaces.",
+        "attribution": "By Doan Xuan Tin (Đoàn Xuân Tín)",
+        "introDetailsLabel": "Education and engineering interests",
+        "howEyebrow": "How I work · Engineering workflow",
+        "howTitle": "Clear structure early prevents integration bottlenecks later.",
+        "howCopy": "Great software starts with clear alignment among people. I focus on establishing shared conventions and clean boundaries early so teammates can work independently without friction—keeping collaboration smooth, code reviews constructive, and everyone moving forward together.",
+        "workflowVisualLabel": "A three-step engineering workflow diagram",
+        "workflowStepOne": "Frame the problem",
+        "workflowStepTwo": "Agree on boundaries",
+        "workflowStepThree": "Review and deliver",
+        "workflowTagsLabel": "Engineering workflow practices",
+        "workflowTagOne": "include/ · src/",
+        "workflowTagTwo": "Git Flow",
+        "workflowTagThree": "WordSprint & BMP24 Processor",
+        "planEyebrow": "2026–2033 · Career roadmap",
         "planTitle": "My plan",
-        "planContextLabel": "What I'm working toward",
-        "contactPrompt": "Looking for an engineer who values clear architecture and thoughtful teamwork? Let's connect.",
-        "githubAttribution": "Xuân Tín · Đoàn Xuân Tín"
+        "planSubtitle": "From fundamentals to technical leadership.",
+        "planContext": "As AI automates routine code generation, a software engineer's core value shifts toward problem framing, system architecture, verification, and sound judgment.",
+        "timelineLabel": "Five career milestones from 2026 to 2033",
+        "ctaEyebrow": "Let's build something thoughtful",
+        "cta": "Looking for a dedicated Software Engineer intern or fresher who values clean architecture and clear teamwork? Let's connect."
     },
-    "ContactPage": {
-        "metadataTitle": "Contact",
-        "eyebrow": "Say hello",
-        "title": "Let's build something useful.",
-        "intro": "I’m open to internship and fresher opportunities, thoughtful collaborations, and conversations about software.",
-        "emailLabel": "Email",
-        "githubLabel": "GitHub",
-        "locationLabel": "Based in",
-        "availability": "Open to internship and fresher opportunities",
-        "responseNote": "The easiest way to reach me is by email."
+    "contact": {
+        "eyebrow": "Digital Business Card · NFC Ready",
+        "title": "Contact",
+        "description": "Save my contact card directly to your phone or reach out through the channels below.",
+        "save": "Save Contact (.vcf)",
+        "email": "Email",
+        "github": "GitHub",
+        "facebook": "Facebook",
+        "instagram": "Instagram",
+        "linkedin": "LinkedIn",
+        "linkedinSoon": "LinkedIn (soon)",
+        "location": "Ho Chi Minh City, Vietnam · UTC +7",
+        "cardNote": "A little about what I'm building",
+        "availability": "Open to Software Engineer intern and fresher opportunities"
     },
-    "Footer": {
+    "footer": {
         "closing": "Thanks for stopping by to see what I'm building.",
-        "identity": "Information Technology · UTC2",
-        "navigationTitle": "Explore",
-        "connectTitle": "Connect",
-        "linkedin": "LinkedIn · Coming soon",
-        "copyright": "All rights reserved."
+        "identity": "Doan Xuan Tin",
+        "navigation": "Navigation",
+        "connect": "Connect",
+        "linkedinSoon": "LinkedIn (soon)",
+        "cv": "View my CV",
+        "utc": "UTC +7",
+        "backToTop": "Back to top",
+        "brand": "Osmo Editorial"
+    },
+    "roadmap": {
+        "01": {
+            "period": "Year 0–1 · 2026–2027",
+            "title": "CS Fundamentals & Junior Engineer",
+            "description": "Complete my IT degree at UTC2 and join a team as an intern or fresher. Master data structures, algorithms, OOP, operating systems, and networking while using AI to accelerate learning through careful reading and verification."
+        },
+        "02": {
+            "period": "Year 1–2 · 2027–2028",
+            "title": "Full-stack & Production Ownership",
+            "description": "Transition from academic prototypes to production systems. Take end-to-end ownership across backend APIs, relational databases, and frontend UI with reliable automated tests and clear documentation."
+        },
+        "03": {
+            "period": "Year 2–4 · 2028–2030",
+            "title": "Mid-Level Engineer & AI Integration",
+            "description": "Deepen expertise in distributed systems, API performance, and cloud deployment. Integrate LLM workflows, semantic search, and evaluation pipelines into resilient production data flows."
+        },
+        "04": {
+            "period": "Year 4–6 · 2030–2032",
+            "title": "System Architecture & Mentorship",
+            "description": "Lead architectural design for multi-service applications, balancing scalability, latency, security, and maintainability while mentoring junior engineers on code quality and debugging."
+        },
+        "05": {
+            "period": "Year 6–7 · 2032–2033",
+            "title": "Senior Software Engineer",
+            "description": "Operate as a technical anchor aligning software architecture with long-term product goals—solving ambiguous high-impact challenges, safeguarding reliability, and multiplying team velocity."
+        }
     }
 }

@@ -23,7 +23,7 @@ The extended palette includes `primary-40` (#5E32F5), `primary-90` (#E6DEFF), `s
 
 ## Typography
 
-Use **Inter** with Vietnamese glyph support for headings, body text, and labels. Use **Source Code Pro** for index numbers and technical metadata. Reserve **Caveat** for short handwritten notes beside images. Set prices, terms, and instructions in Inter. Left-align long passages and break headings at natural phrase boundaries.
+Use **Inter** with Vietnamese glyph support for headings, body text, and labels. Use **JetBrains Mono** for index numbers, code, and technical metadata. Reserve **Caveat** for short handwritten notes beside images. Set prices, terms, and instructions in Inter. Left-align long passages and break headings at natural phrase boundaries.
 
 The three middle columns give font size and line height, weight, and letter spacing. Dimensions are in pixels at the browser's default font size and can be implemented in rem.
 
@@ -72,6 +72,12 @@ Leave more space between groups than within them. If the heading, image, and but
 | Accordion open/close  | 200 ms   | `cubic-bezier(0.2, 0, 0, 1)`    |
 
 The default delay is 0. When the order of showcase images matters, stagger their entrances by 40 ms and cap the total delay at 120 ms. Make content and controls available immediately. Animate only `transform` and `opacity`. Update colors, layout height, and accessibility states immediately. Show or hide accordion panels according to their state. The icon may rotate or the content may fade in. When `prefers-reduced-motion` is active, disable movement, smooth scrolling, and page transitions. Make the final state and content usable immediately.
+
+## Home portrait stage
+
+The Home introduction uses a pure white editorial surface with the owner’s high-contrast monochrome stipple portrait (`public/images/profile/head-stipple-contrast.png`, prepared from `head-stipple.png`). Preserve its fine marks on white with multiply blending; keep eyes, nose, and lips distinct at hero size. Crossfade a restrained, animated code-stipple canvas into the sharp source as the scroll scene progresses. Keep the greeting ink-dark and the name and subtitle in contrast-safe muted ink. Keep a shared 2:3 coordinate stage for the head, glasses, beanie, and alignment layers; size the beanie to the hairline and keep the glasses frame light enough to leave the eyes legible. Use charcoal ink, with blue reserved for lens tint and small details. Keep ambient code marks at or below 0.14 opacity. Place brief annotations beside the portrait on wide screens and in normal flow on narrow screens. Keep the localized heading, concise role and UTC2 / Ho Chi Minh City line, social links, and featured-project action readable without overlap.
+
+The portrait stage may use a sticky scroll scene when motion is allowed. Hold the portrait for a deliberate sequence: lift the beanie first, slide the glasses away second, then hold on the uncovered face before the featured-project section follows. Keep the sequence long enough to make those steps distinct. Keep the headline, portrait, social links, and featured-project action available at rest. Buttons remain keyboard reachable and clearly named. On narrow screens and when reduced motion is active, return the scene to natural document flow, stop ambient loops, and expose its content without a scroll sequence.
 
 ## Components and interaction cues
 
